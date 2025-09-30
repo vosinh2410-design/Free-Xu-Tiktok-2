@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tặng xu TikTok ảo 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Tặng Xu TikTok Ảo 🎉</h1>
+    <input type="text" id="username" placeholder="Nhập tên TikTok của bạn">
+    
+    <select id="coin">
+      <option value="100">100 xu</option>
+      <option value="500">500 xu</option>
+      <option value="1000">1000 xu</option>
+    </select>
+    
+    <button id="btn">Nhận Xu Ngay 💰</button>
+    
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
